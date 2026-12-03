@@ -1,0 +1,64 @@
+"""
+Rissa Stone
+Lab 1
+"""
+from turtle import *
+# Variables for settings
+background_color = "pink"
+drawing_speed = 2
+square_size = 150
+circle_size = 200
+# Set up the screen
+bgcolor(background_color)
+speed(drawing_speed)
+# Variable to choose what to draw
+draw_square = True
+draw_circle = True
+draw_rectangle = True
+draw_hexagon = True
+# Shape 1: Black Square
+if draw_square:
+    penup()
+    goto(-200, 0)
+    pendown()
+    color("black")
+    begin_fill()
+    for i in range(4):
+        forward(150)
+        left(90)
+    end_fill()
+# Shape 2: Purple Circle
+if draw_circle:
+    penup()
+    goto(100, 20)
+    pendown()
+    color("purple")
+    begin_fill()
+    circle(circle_size)
+    end_fill()
+# Shape 3: Blue Rectangle
+if draw_rectangle:
+    penup()
+    goto(-350, -150)
+    pendown()
+    color("blue")
+    begin_fill()
+    for i in range(2):
+        forward(300)
+        left(90)
+        forward(150)
+        left(90)
+    end_fill()
+# Shape 4: Green Hexagon
+if draw_hexagon:
+    penup()
+    goto(250, -100)
+    pendown()
+    color("green")
+    begin_fill()
+    for i in range(6):
+        forward(100)
+        left(60)
+    end_fill()
+#finish the drawing
+done()
